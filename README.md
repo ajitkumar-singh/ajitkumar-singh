@@ -1,4 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ajit Kumar Singh 👋
+### Data Analyst | SQL, Python, Power BI
+
+I turn messy data into clear business decisions.
+
+**My Work:**
+- 📊 Zomato Bangalore Analysis - 20,000 Restaurants in Power BI
+- 🛒 Retail Medallion Pipeline - Bronze / Silver / Gold in SQL + Python
+- 🛍️ E-Commerce Segmentation - 50,000+ Rows in PostgreSQL + Tableau
+
+**Skills:** SQL | PostgreSQL | Python | Pandas | Power BI | DAX | Tableau | Excel
+
+📍 Delhi, India | 📧 ajitvijayks@gmail.com
+
 
 <!--
 **ajitkumar-singh/ajitkumar-singh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
